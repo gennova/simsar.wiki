@@ -6,4 +6,4 @@ Update Release Note
 * Fix admin login data
 * Update tblbarang, peminjaman, lokasi, kondisi
 * Add code length Kode Ruangan
-* 
+* Update log level
