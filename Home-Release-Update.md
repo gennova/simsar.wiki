@@ -7,3 +7,4 @@ Update Release Note
 * Update tblbarang, peminjaman, lokasi, kondisi
 * Add code length Kode Ruangan
 * Update log level
+* IP login detection
