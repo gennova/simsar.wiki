@@ -8,3 +8,4 @@ Update Release Note
 * Add code length Kode Ruangan
 * Update log level
 * IP login detection
+* Update lastlogin date format indonesia GMT+7
