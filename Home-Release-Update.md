@@ -9,3 +9,4 @@ Update Release Note
 * Update log level
 * IP login detection
 * Update lastlogin date format indonesia GMT+7
+* Fix format Report (dinamis based on data unit)
